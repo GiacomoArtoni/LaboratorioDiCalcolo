@@ -31,3 +31,6 @@ In questa sezione sono raccolte le slide delle lezioni presentate durante il cor
 | **25. Funzioni in C**                             | 23/11/2026 | [Lezione_25.pdf](./Lezione_25.pdf) |
 | **26. Passaggio degli argomenti**                 | 23/11/2026 | [Lezione_26.pdf](./Lezione_26.pdf) |
 | **27. Organizzazione di un programma**            | 24/11/2026 | [Lezione_27.pdf](./Lezione_27.pdf) |
+| **28. Stringhe e caratteri**                      | 30/11/2026 | [Lezione_28.pdf](./Lezione_28.pdf) |
+| **29. Manipolazione di stringhe e file**          | 30/11/2026 | [Lezione_29.pdf](./Lezione_29.pdf) |
+| **30. Python per l’analisi dei dati**             | 01/12/2026 | [Lezione_30.pdf](./Lezione_30.pdf) |
