@@ -14,6 +14,9 @@ Per avvisi, comunicazioni e informazioni in tempo reale sul corso, iscriversi al
 * `extra/`: Risorse integrative per la preparazione alle esercitazioni e all'esame.
 * `lezioni/`: PDF delle slide presentate in aula.
 
+## Codice OPIS
+X306Y4WM
+
 ## Orari e Sedi
 
 ### Lezioni Frontali
