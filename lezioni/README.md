@@ -34,3 +34,5 @@ In questa sezione sono raccolte le slide delle lezioni presentate durante il cor
 | **28. Stringhe e caratteri**                      | 30/11/2026 | [Lezione_28.pdf](./Lezione_28.pdf) |
 | **29. Manipolazione di stringhe e file**          | 30/11/2026 | [Lezione_29.pdf](./Lezione_29.pdf) |
 | **30. Python per l’analisi dei dati**             | 01/12/2026 | [Lezione_30.pdf](./Lezione_30.pdf) |
+| **31. Grafici e integrazione deterministica**     | 14/12/2026 | [Lezione_31.pdf](./Lezione_31.pdf) |
+| **32. Metodo Monte Carlo**                        | 14/12/2026 | [Lezione_32.pdf](./Lezione_32.pdf) |

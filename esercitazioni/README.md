@@ -14,3 +14,5 @@
 | **05. Numeri casuali e array**                       | 09/11/2026 - 10/11/2026 | [esercitazione_05.pdf](./esercitazione_05/esercitazione_05.pdf) |
 | **06. File e array multidimensionali**               | 16/11/2026 - 17/11/2026 | [esercitazione_06.pdf](./esercitazione_06/esercitazione_06.pdf) |
 | **07. Funzioni e scrittura su file**                 | 23/11/2026 - 24/11/2026 | [esercitazione_07.pdf](./esercitazione_07/esercitazione_07.pdf) |
+| **08. Hit or miss**                                  | 30/11/2026 - 01/12/2026 | [esercitazione_08.pdf](./esercitazione_08/esercitazione_08.pdf) |
+| **09. Cifrario**                                     | 14/12/2026 - 15/12/2026 | [esercitazione_09.pdf](./esercitazione_09/esercitazione_09.pdf) |
